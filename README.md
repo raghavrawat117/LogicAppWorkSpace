@@ -1,7 +1,13 @@
+# Liquid Transform for Logic App Standard Tier
 ### Setup
 1. [MS Doc to setup logic App and run locally.](https://learn.microsoft.com/en-us/azure/logic-apps/create-standard-workflows-visual-studio-code)
 2. [When the setup fails.](https://mikestephenson.me/2025/07/12/i-keep-setting-up-logic-apps-incorrectly/)
 3. [When Triggering fails](https://stackoverflow.com/questions/79186088/azure-logic-app-local-debugging-getting-directapiauthorizationrequired-error)
+
+#### Video Reference
+1. [Creating Logic App](https://www.youtube.com/watch?v=7bThSU0F9vM&list=PLm0VCJgNxnpf3hdvhAqTtk9BF8p2K6oxF&index=21)
+2. [Testing Liquid Template](https://www.youtube.com/watch?v=iGbYceu5PAU&list=PLm0VCJgNxnpf3hdvhAqTtk9BF8p2K6oxF&index=21)
+3. [Json to Json Transform](https://www.youtube.com/watch?v=rrrgVmDtf8k&list=PLm0VCJgNxnpf3hdvhAqTtk9BF8p2K6oxF&index=22)
 
 ## Liquid Templaates in logic App
 
