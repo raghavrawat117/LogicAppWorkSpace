@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "DemoLogicApp",
+      "path": "./DemoLogicApp"
+    }
+  ],
+  "settings": {
+    "terminal.integrated.env.windows": {
+      "PATH": "C:\\Users\\ragrawat\\.azurelogicapps\\dependencies\\DotNetSDK;${env:PATH}"
+    },
+    "omnisharp.dotNetCliPaths": [
+      "C:\\Users\\ragrawat\\.azurelogicapps\\dependencies\\DotNetSDK"
+    ],
+    "azurite.location": "C:\\Users\\ragrawat\\.azurelogicapps\\.azurite"
+  }
+}
