@@ -120,7 +120,8 @@ Output Json =
 If the action doesn't appear properly, restart the worspace by opening it's folder in vs code.
 <img width="1474" height="636" alt="image-1" src="https://github.com/user-attachments/assets/fdbf817f-e7bb-43be-9a2a-a4b3d0fe0233" />
 
-### Step 3. Send the Request and get transformed JSON as response
+### Step 3. Run the app and Send the Request and get transformed JSON as response
+To obtain request URL use the call back URL from Overview while keep the app running (Function URL from console doesn't work.)
 <img width="1358" height="809" alt="image-2" src="https://github.com/user-attachments/assets/6a3d7762-fd24-4572-b84e-d1bd430a4a99" />
 
 ### Step 4. Keep the app running and check the Logs from Overview
